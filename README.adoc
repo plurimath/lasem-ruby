@@ -2,8 +2,22 @@
 
 image:https://img.shields.io/gem/v/lasem.svg[Gem Version, link=https://rubygems.org/gems/lasem]
 image:https://img.shields.io/github/license/plurimath/lasem-ruby.svg[License]
+image:https://img.shields.io/badge/status-retired-orange[Retired - superseded by logifos]
 
 image::docs/images/hero_quadratic.png[Quadratic formula rendered with Lasem]
+
+== This gem is retired
+
+*logifos* (https://github.com/logifos/logifos-rs) supersedes Lasem as the
+Plurimath ecosystem's math renderer: a native Rust engine with its own
+MathML layout, OpenType MATH grading, and SVG output - no GNOME/Cairo/Pango
+system stack, and Ruby, TypeScript, Python, and WASM runtimes over one core.
+
+Migrate: add `gem "logifos"` to your Gemfile and render through
+`Plurimath::Math::Formula#render` (engine `:logifos`; it needs a
+`library_path:` and `fonts:` - see the plurimath README) or drive the
+`logifos` gem's `NativeRuntime` directly. No further releases will be cut
+from this repository.
 
 
 == Purpose
